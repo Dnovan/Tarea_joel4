@@ -21,7 +21,8 @@ class MyApp extends StatelessWidget {
             // La ruta al GIF de carga.
             placeholder: 'assets/loading.gif',
             // La imagen de la red que se mostrará.
-            image: 'https://picsum.photos/250?image=9',
+            image:
+                'https://tse4.mm.bing.net/th/id/OIP.bhliWiq3gPcohbC8MgxuKgHaFj?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3a',
           ),
         ),
       ),
